@@ -1,0 +1,10 @@
+package LeetPractice260525;
+
+public class Interview {
+	public static void main(String[] args) {
+		String name = "prakash";
+		int size = 3;
+		
+	}
+
+}

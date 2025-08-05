@@ -1,0 +1,22 @@
+package Practice17July;
+
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+public class CountVowels {
+	public static void main(String[] args) {
+		List<String> input = List.of(
+			    "Hello World",
+			    "Java Streams are powerful",
+			    "Practice makes perfect"
+			);
+		Map<Character,Long> result = getCountVowels(input);
+	}
+
+	private static Map<Character, Long> getCountVowels(List<String> input) {
+		Set<Character> vowels = Set.of('a','e','i','o','u');
+		return ;
+	}
+
+}

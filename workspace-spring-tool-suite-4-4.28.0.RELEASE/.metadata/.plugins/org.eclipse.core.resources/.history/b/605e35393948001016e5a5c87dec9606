@@ -1,0 +1,26 @@
+package MalaysianHackerRank;
+
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.stream.Collectors;
+
+public class GroupAnagrams {
+	public static void main(String[] args) {
+		List<String> input = List.of("eat", "tea", "tan", "ate", "nat", "bat");
+		HasMap<String,List<String>> result = getGroupAnagrams(input);
+		System.out.println(result);
+	}
+
+	private static Map<String, List<String>> getGroupAnagrams(List<String> input) {
+		return input.stream()
+	    .collect(Collectors.groupingBy(
+	        word -> {
+	            char[] chars = word.toCharArray();
+	            Arrays.sort(chars);
+	            return new String(chars); // <- this becomes the key
+	        }
+	    ));
+
+}}

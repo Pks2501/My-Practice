@@ -1,0 +1,15 @@
+package StartPractice11072025;
+
+import java.util.Map;
+
+public class NonRepeatingCharacter {
+	public static void main(String[] args) {
+		String s = "interview";
+		String result = getNonRepeatingCharacter(s);
+	}
+
+	private static String getNonRepeatingCharacter(String s) {
+		Map<Character,Long> repeatingCharcter =  s.chars().mapToObj(c -> (char)c).filter(c -> Character.isAlphabetic(c)).;
+	}
+
+}

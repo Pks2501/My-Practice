@@ -1,0 +1,17 @@
+package StartPractice090725;
+
+public class Transaction1Main {
+	public static void main(String[] args) {
+		List<Transaction> transactions = List.of(
+			    new Transaction("C001", 250.0, LocalDate.now().minusDays(10)),
+			    new Transaction("C002", 300.0, LocalDate.now().minusDays(20)),
+			    new Transaction("C001", 150.0, LocalDate.now().minusDays(5)),
+			    new Transaction("C003", 500.0, LocalDate.now().minusDays(70)),  // Outside 60 days
+			    new Transaction("C002", 100.0, LocalDate.now().minusDays(15)),
+			    new Transaction("C002", 120.0, LocalDate.now().minusDays(7)),
+			    new Transaction("C001", 200.0, LocalDate.now().minusDays(40)),
+			    new Transaction("C003", 50.0, LocalDate.now().minusDays(3)),
+			    new Transaction("C001", 90.0, LocalDate.now().minusDays(2)));
+	}
+
+}

@@ -1,0 +1,30 @@
+package Practice15July;
+
+import java.util.LinkedList;
+import java.util.List;
+
+public class EvenOrOddNumberRelocation {
+	public static void main(String[] args) {
+		int[] nums = {3, 1, 2, 4, 7, 6};
+		int[] output = getEvenOrOddNumberRelocation(nums);
+	}
+
+	private static int[] getEvenOrOddNumberRelocation(int[] nums) {
+		List<Integer> result = new LinkedList<>();
+		for(int numbers:nums) {
+			if(numbers%2==0) {
+				result.add(numbers);
+			}
+		}
+		
+		for(int numbers:nums) {
+			if(numbers%2!=0) {
+				result.add(numbers);
+			}
+		}
+		
+		return null;
+	}
+	
+
+}

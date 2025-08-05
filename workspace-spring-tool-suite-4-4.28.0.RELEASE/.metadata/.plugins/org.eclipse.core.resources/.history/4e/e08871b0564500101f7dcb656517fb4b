@@ -1,0 +1,31 @@
+package LeetPractice09062025;
+
+import java.util.Scanner;
+
+public class BabluPractice1 {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);	
+		System.out.println("Enter your First Letter....");
+		int a = sc.nextInt();
+		System.out.println("Type Your First Number " + a);
+		int b = sc.nextInt();
+		System.out.println("Type Your Second Number " + b);
+		int c = sc.nextInt();
+		System.out.println("Type Your Second Number " + c);
+		int result = getBigNumber(a,b,c);
+		System.out.println("Result of Big Number : " + result);
+	}
+
+	private static int getBigNumber(int a, int b, int c) {
+		int big = 0;
+		if(a<b) {
+			big = b;
+		}else if(a>b) {
+			big = a;
+		}else {
+			big = c;
+		}
+		return big;
+	}
+
+}

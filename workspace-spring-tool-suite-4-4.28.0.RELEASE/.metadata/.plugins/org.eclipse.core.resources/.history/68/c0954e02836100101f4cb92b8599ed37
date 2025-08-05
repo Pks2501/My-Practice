@@ -1,0 +1,10 @@
+package Practice15July;
+
+public class GroupWordsByTheirChars {
+	public static void main(String[] args) {
+		List<String> words = Arrays.asList("apple", "ant", "ball", "bat", "cat", "cab");
+		Map<Character,List<String>> result = getGroupWordsByTheirChars();
+
+	}
+
+}

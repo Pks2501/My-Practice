@@ -1,0 +1,19 @@
+package Practice15July;
+
+public class FindMaxNumber {
+	public static void main(String[] args) {
+		int [] input = {10, 5, 20, 8, 15};
+		getFindMaxNumber(input);
+	}
+
+	private static void getFindMaxNumber(int[] input) {
+		int largest = 0;
+		for(int i=0;i<input.length-1;i++) {
+			if(input[i]>input[i+1]) {
+				largest = input[i];
+			}
+		}
+		System.out.println("Largest :" + largest);
+	}
+
+}

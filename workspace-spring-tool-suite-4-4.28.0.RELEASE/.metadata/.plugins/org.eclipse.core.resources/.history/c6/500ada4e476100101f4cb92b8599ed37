@@ -1,0 +1,8 @@
+package Practice15July;
+
+public class FindMaxNumber {
+	public static void main(String[] args) {
+		int [] input = {10, 5, 20, 8, 15};
+	}
+
+}

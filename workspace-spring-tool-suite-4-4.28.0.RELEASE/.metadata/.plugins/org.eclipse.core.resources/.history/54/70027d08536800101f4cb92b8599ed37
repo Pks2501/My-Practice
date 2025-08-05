@@ -1,0 +1,24 @@
+package Practice23July2025;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.function.Function;
+import java.util.stream.Collectors;
+
+public class FindMostFrequentWord {
+	public static void main(String[] args) {
+		List<String> paragraphs = List.of(
+			    "Java is awesome. Java stream API is powerful.",
+			    "Streams help in writing clean Java code. Java Java Java.",
+			    "Functional programming is different from OOP. Streams are interesting."
+			);
+		List<String> frequentWords = getFindMostFrequentWord(paragraphs);
+		System.out.println(frequentWords);
+	}
+
+	private static List<String> getFindMostFrequentWord(List<String> paragraphs) {
+		Map<String,Long> countWords =  paragraphs.stream()
+				
+	}
+
+}

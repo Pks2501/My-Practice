@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;HackerRanks.isPalindrome&apos; to &apos;IsPalindrome&apos;&#x0D;&#x0A;- Original project: &apos;Code Practice&apos;&#x0D;&#x0A;- Original element: &apos;HackerRanks.isPalindrome&apos;&#x0D;&#x0A;- Renamed element: &apos;HackerRanks.IsPalindrome&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;isPalindrome&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;HackerRanks{isPalindrome.java[isPalindrome" matchStrategy="1" name="IsPalindrome" qualified="false" references="true" similarDeclarations="false" stamp="1744877290535" textual="false" version="1.0"/>
+</session>

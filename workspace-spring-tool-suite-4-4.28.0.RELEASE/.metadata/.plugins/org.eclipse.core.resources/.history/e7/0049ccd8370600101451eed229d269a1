@@ -1,0 +1,9 @@
+package VeerapsPractice;
+
+public class ProgrammerMain {
+	
+	public static void main(String[] args) {
+		Programmer p1 = new Programmer("Prakash", "SSE Engineer", 8);
+	}
+
+}

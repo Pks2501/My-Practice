@@ -1,0 +1,23 @@
+package LeetPractice09062025;
+
+import java.util.Arrays;
+import java.util.Comparator;
+import java.util.List;
+
+public class TerminalOperations2 {
+	public static void main(String[] args) {
+		List<String> reviews = List.of(
+			    "Great service and excellent product!",
+			    "Superb experience with fast delivery.",
+			    "Amazing quality and affordable price."
+			);
+		List<String> result = getTerminalOperations2(reviews);
+		System.out.println("Result " + result);
+	}
+
+	private static List<String> getTerminalOperations2(List<String> reviews) {
+		return reviews.stream().flatMap(sentence -> Arrays.stream(sentence.toLowerCase().replaceAll("\\{Punct}", " ").split("\\s+"))).distinct().filter(words ->  words.length()>=5)
+				.sorted(Comparator.comparingInt(words -> words.length())).limit(3).toList();
+	}
+
+}

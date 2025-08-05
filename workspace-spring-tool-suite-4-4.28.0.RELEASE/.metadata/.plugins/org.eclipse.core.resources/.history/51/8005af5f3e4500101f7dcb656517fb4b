@@ -1,0 +1,14 @@
+package LeetPractice09062025;
+
+public class TerminalOperations5 {
+	public static void main(String[] args) {
+		List<Employee> employees = List.of(
+			    new Employee("Alice", "HR", 50000),
+			    new Employee("Bob", "HR", 55000),
+			    new Employee("Charlie", "IT", 70000),
+			    new Employee("Diana", "IT", 75000),
+			    new Employee("Eva", "Finance", 60000)
+			);
+	}
+
+}

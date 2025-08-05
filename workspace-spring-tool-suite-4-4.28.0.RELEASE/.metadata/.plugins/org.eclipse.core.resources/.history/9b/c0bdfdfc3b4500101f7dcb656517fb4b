@@ -1,0 +1,13 @@
+package LeetPractice09062025;
+
+import java.util.List;
+import java.util.Set;
+
+public class TerminalOperations3 {
+	public static void main(String[] args) {
+		List<String> names = List.of("Alice", "Bob", "Eve", "Uma", "Oscar", "Charlie");
+		Set<Character> vowels = Set.of('a','e','i','o','u');
+
+	}
+
+}

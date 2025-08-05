@@ -1,0 +1,9 @@
+package Practice15July;
+
+public class SecondSmallestUsingSorted {
+	public static void main(String[] args) {
+		int[] nums = {7, 3, 9, 1, 6, 2};
+		getSecondSmallestUsingSorted(nums);
+	}
+
+}

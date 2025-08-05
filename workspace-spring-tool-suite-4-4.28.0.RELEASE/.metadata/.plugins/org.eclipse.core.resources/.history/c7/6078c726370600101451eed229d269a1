@@ -1,0 +1,15 @@
+package VeerapsPractice;
+
+public class Programmer {
+	String name;
+	String language;
+	int experience;
+	
+	
+	Programmer(String name,String language,int experience){
+		this.name = name;
+		this.language = language;
+		this.experience = experience;
+	}
+
+}

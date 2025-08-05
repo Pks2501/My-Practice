@@ -1,0 +1,8 @@
+package LeetPractice09062025;
+
+public class TerminalOperations1 {
+	public static void main(String[] args) {
+		List<String> emails = List.of("john@me.com", "sara@gmail.com", "user@qq.com");
+	}
+
+}

@@ -1,0 +1,16 @@
+package Practice23July2025;
+
+public class EmployeeMain {
+	public static void main(String[] args) {
+		List<Employee> employees = List.of(
+			    new Employee("Alice", "IT", 95000),
+			    new Employee("Bob", "Finance", 70000),
+			    new Employee("Charlie", "IT", 87000),
+			    new Employee("David", "IT", 91000),
+			    new Employee("Eve", "Finance", 72000),
+			    new Employee("Frank", "HR", 60000),
+			    new Employee("Grace", "Finance", 65000)
+			);
+	}
+
+}

@@ -1,0 +1,13 @@
+package VeerapsPractice;
+
+public class Programmer {
+	String name;
+	String language;
+	int experience;
+	
+	
+	programmer(String name,String language,experience){
+		
+	}
+
+}

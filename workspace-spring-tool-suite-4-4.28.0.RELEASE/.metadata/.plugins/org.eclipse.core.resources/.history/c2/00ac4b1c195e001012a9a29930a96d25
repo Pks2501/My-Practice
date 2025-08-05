@@ -1,0 +1,10 @@
+package StartPractice11072025;
+
+import java.time.LocalDate;
+
+public class Transaction {
+	  private String customerId;
+	    private double amount;
+	    private LocalDate transactionDate;
+
+}

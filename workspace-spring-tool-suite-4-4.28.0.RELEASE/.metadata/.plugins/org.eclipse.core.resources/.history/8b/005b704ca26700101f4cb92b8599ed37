@@ -1,0 +1,10 @@
+package Practice23July2025;
+
+public class FilterRemoveDuplicates {
+	public static void main(String[] args) {
+		List<String> names = Arrays.asList("john", "emma", "alex", "john", "emma", "alex", "mike");
+		List<String> result = getFilterRemoveDuplicates(names);
+
+	}
+
+}

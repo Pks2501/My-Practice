@@ -1,0 +1,27 @@
+package LeetPractice04062025;
+
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.function.Function;
+import java.util.stream.Collectors;
+
+public class GroupDomainOccurences {
+	public static void main(String[] args) {
+		List<String> emails = List.of(
+			    "bob@gmail.com", "alice@yahoo.com", "eve@gmail.com", "john@outlook.com"
+			);
+		Optional<Map.Entry<String, Long>> result = getGroupDomainOccurences(emails);
+	}
+
+	private static Map<String, Long> getGroupDomainOccurences(List<String> emails) {
+		return emails.stream()
+				.map(email -> email.substring(email.indexOf("@") +1)).distinct().collect(Collectors.groupingBy(Function.identity(),Collectors.counting()
+						))
+				//.entrySet()
+				//.stream()
+				
+				;
+	}
+
+}

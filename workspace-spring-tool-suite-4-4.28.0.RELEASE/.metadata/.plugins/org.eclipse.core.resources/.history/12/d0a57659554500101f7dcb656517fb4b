@@ -1,0 +1,16 @@
+package LeetPractice09062025;
+
+import java.util.List;
+
+public class PrimitiveNumbersBablu {
+	public static void main(String[] args) {
+		int i =10;
+		int j = 20;
+		List<Integer> result = getPrimitiveNumbersBablu(i,j);
+	}
+
+	private static List<Integer> getPrimitiveNumbersBablu(int i, int j) {
+		return Integer.;
+	}
+
+}

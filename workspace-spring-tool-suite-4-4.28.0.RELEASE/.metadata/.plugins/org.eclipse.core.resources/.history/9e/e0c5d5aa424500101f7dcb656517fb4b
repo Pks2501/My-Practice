@@ -1,0 +1,8 @@
+package LeetPractice09062025;
+
+public class Product {
+	 String name;
+	    String category;
+	    double price;
+
+}

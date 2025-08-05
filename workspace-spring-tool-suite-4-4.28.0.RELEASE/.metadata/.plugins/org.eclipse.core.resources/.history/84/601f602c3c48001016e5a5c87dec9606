@@ -1,0 +1,22 @@
+package MalaysianHackerRank;
+
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.function.Function;
+import java.util.stream.Collectors;
+
+public class FrequentElements {
+	public static void main(String[] args) {
+		int [] input = {1,1,1,2,2,3};
+		int k =2;
+		 List<Integer> result = getFrequentElements(input,k);
+	}
+
+	private static  List<Integer> getFrequentElements(int[] input,int k) {
+		Map<Integer, Long> frequencyCheck =  Arrays.stream(input).boxed()
+				.collect(Collectors.groupingBy(Function.identity(),HashMap::new,Collectors.counting()));
+	}
+
+}

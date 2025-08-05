@@ -1,0 +1,14 @@
+package Practice14July;
+
+public class ContainsDuplocate {
+	public static void main(String[] args) {
+		int [] input = {1, 2, 3, 4, 1};
+		boolean output = getContainsDuplocate(input);
+	}
+
+	private static boolean getContainsDuplocate(int[] input) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+}

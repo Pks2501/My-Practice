@@ -1,0 +1,31 @@
+package TwoPointers;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class ReverseArray {
+	public static void main(String[] args) {
+		int [] nums = {1, 1, 2, 2, 3, 4, 4};
+		List<Integer> result = getReverseArray(nums);
+		System.out.println(result);
+ 	}
+
+	private static List<Integer> getReverseArray(int[] nums) {
+		int left = 0;
+		int right = nums.length-1;
+		List<Integer> list = new ArrayList<>();
+		//int[] temp1 = new int[nums.length];
+		while(left<right) {
+			int temp = nums[left];
+			nums[left]=nums[right];
+			nums[right]=temp;	
+			list.add(temp);
+			//System.out.println("Temp of elements :" + temp);//4,4,3,
+			left++;
+			right--;
+		}
+		
+		return list;
+	}
+
+}

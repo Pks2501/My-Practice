@@ -1,0 +1,9 @@
+package Practice15July;
+
+public class FindPalindrome {
+	public static void main(String[] args) {
+		List<String> words = Arrays.asList("level", "world", "radar", "java", "madam", "hello");
+
+	}
+
+}

@@ -1,0 +1,17 @@
+package Practice14July;
+
+import java.util.HashSet;
+import java.util.Set;
+
+public class RemoveDuplicates {
+	public static void main(String[] args) {
+		int[] input = { 1, 1, 2, 2, 3, 4, 4 };
+		Set<Integer> set = new HashSet<>();
+		if (set.contains(input)) {
+
+		}
+	}
+
+}
+
+//int [] output = Arrays.stream(input).distinct().collect(Collectors.groupingBy(Function.identity(),new::LinkedHashSet<E>));

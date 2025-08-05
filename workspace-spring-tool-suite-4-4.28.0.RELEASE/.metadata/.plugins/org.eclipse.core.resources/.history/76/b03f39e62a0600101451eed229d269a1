@@ -1,0 +1,9 @@
+package VeerapsPractice;
+
+public class InheritanceSmartPhone extends InheritancePhone {
+	
+	void ClickPicture() {
+		System.out.println("Clicking a picture....:");
+	}
+
+}

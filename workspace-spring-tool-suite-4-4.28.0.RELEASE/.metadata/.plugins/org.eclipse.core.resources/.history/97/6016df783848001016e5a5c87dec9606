@@ -1,0 +1,17 @@
+package MalaysianHackerRank;
+
+import java.util.HashMap;
+import java.util.List;
+
+public class GroupAnagrams {
+	public static void main(String[] args) {
+		List<String> input = List.of("eat", "tea", "tan", "ate", "nat", "bat");
+		HashMap<String,List<String>> result = getGroupAnagrams(input);
+		System.out.println(result);
+	}
+
+	private static HashMap<String, List<String>> getGroupAnagrams(List<String> input) {
+		return input.st;
+	}
+
+}

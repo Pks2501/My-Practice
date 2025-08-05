@@ -1,0 +1,14 @@
+package StartPractice11072025;
+
+public class Transaction1Main {
+	List<Transaction1> transactions = List.of(
+		    new Transaction("C001", "CREDIT", 1000.0, LocalDate.now().minusDays(10)),
+		    new Transaction("C001", "DEBIT", 500.0, LocalDate.now().minusDays(5)),
+		    new Transaction("C001", "CREDIT", 700.0, LocalDate.now().minusDays(40)), // should be excluded
+		    new Transaction("C002", "DEBIT", 300.0, LocalDate.now().minusDays(20)),
+		    new Transaction("C002", "CREDIT", 900.0, LocalDate.now().minusDays(15)),
+		    new Transaction("C003", "DEBIT", 200.0, LocalDate.now().minusDays(3)),
+		    new Transaction("C003", "CREDIT", 800.0, LocalDate.now().minusDays(1))
+		);
+
+}

@@ -1,0 +1,9 @@
+package StartPractice090725;
+
+public class Order {
+	private String orderId;
+    private String customerId;
+    private double amount;
+    private LocalDate orderDate;
+
+}

@@ -1,0 +1,9 @@
+package Practice15July;
+
+public class SumOfEvenNumbers {
+	public static void main(String[] args) {
+		int[] nums = {3, 6, 2, 9, 8, 5};
+		getSumOfEvenNumbers(nums);
+	}
+
+}

@@ -1,0 +1,15 @@
+package LeetPractice04062025;
+
+import java.util.List;
+
+public class FilterCountUniqueWords {
+	public static void main(String[] args) {
+		List<String> sentences = List.of(
+			    "Java is fun.",
+			    "Streams are powerful and fun.",
+			    "Fun with Java Streams!"
+			);
+		
+	}
+
+}

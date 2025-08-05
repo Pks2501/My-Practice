@@ -1,0 +1,13 @@
+package LeetPractice09062025;
+
+public class TerminalOperations4 {
+	public static void main(String[] args) {
+		List<String> paragraphs = List.of(
+			    "Java is powerful.", 
+			    "Streams simplify data processing.", 
+			    "Java makes code clean and concise."
+			);
+		String [] result = getTerminalOperations4(paragraphs);
+	}
+
+}

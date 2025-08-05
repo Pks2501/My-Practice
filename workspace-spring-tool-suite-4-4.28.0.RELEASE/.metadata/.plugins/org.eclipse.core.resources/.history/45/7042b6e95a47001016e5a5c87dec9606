@@ -1,0 +1,8 @@
+package MalaysianHackerRank;
+
+public class Order {
+	void trackOrder() {
+		System.out.println("Order placed....");
+	}
+
+}

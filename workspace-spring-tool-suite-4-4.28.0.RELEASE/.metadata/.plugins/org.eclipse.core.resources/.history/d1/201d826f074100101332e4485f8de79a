@@ -1,0 +1,10 @@
+package LeetPractice03062025;
+
+public class RemoveAllCharacters {
+	public static void main(String[] args) {
+		String input = "sunithaa bablu";
+		String output = removeDuplicateChars(input);
+		System.out.println(output);
+	}
+
+}

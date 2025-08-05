@@ -1,0 +1,9 @@
+package Practice15July;
+
+public class CombineTwoArrays {
+	public static void main(String[] args) {
+		int arr1 = {3, 5, 1, 7};
+		int arr2 = {2, 5, 8, 1};
+	}
+
+}

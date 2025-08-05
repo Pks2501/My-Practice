@@ -1,0 +1,9 @@
+package Practice14July;
+
+public class MoveZeroes {
+	public static void main(String[] args) {
+		int [] input = {0, 1, 0, 3, 12};
+		List<Integer> output = getMoveZeroes(input);
+ 	}
+
+}

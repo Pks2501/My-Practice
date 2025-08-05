@@ -1,0 +1,14 @@
+package LeetPractice04062025;
+
+import java.util.List;
+import java.util.Map;
+
+public class GroupDomainOccurences {
+	public static void main(String[] args) {
+		List<String> emails = List.of(
+			    "bob@gmail.com", "alice@yahoo.com", "eve@gmail.com", "john@outlook.com"
+			);
+		Map<String, Long> result = getGroupDomainOccurences(emails);
+	}
+
+}

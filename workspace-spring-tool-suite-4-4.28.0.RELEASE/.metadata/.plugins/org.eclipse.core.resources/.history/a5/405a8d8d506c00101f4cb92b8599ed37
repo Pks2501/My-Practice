@@ -1,0 +1,16 @@
+package AdvancedJava;
+
+import java.util.List;
+
+public class Sample2 {
+	public static void main(String[] args) {
+		int [] arr1 = {4,2,7,1};
+		int [] arr2 = {8,4,7,3};
+		List<Integer> result = removeDuplicates(arr1,arr2);
+	}
+
+	private static void removeDuplicates(int[] arr1, int[] arr2) {
+		
+	}
+
+}

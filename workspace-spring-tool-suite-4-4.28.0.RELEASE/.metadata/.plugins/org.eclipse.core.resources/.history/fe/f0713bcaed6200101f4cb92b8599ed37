@@ -1,0 +1,12 @@
+package Practice17July;
+
+import java.util.List;
+import java.util.Map;
+
+public class WordLengthFrequency {
+	public static void main(String[] args) {
+		List<String> input = List.of("apple", "banana", "pear", "kiwi", "fig", "  ", null, "grape");
+		Map<Integer, Long> result = getWordLengthFrequency(input);
+	}
+
+}

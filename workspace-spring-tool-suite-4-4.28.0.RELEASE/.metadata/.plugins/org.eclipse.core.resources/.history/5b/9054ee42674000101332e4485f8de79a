@@ -1,0 +1,21 @@
+package LeetPractice03062025;
+
+import java.util.List;
+import java.util.Map;
+
+public class WordFrequency {
+	public static void main(String[] args) {
+		List<String> paragraphs = List.of(
+				  "Java streams are powerful.",
+				  "Streams simplify data processing. Java rocks!",
+				  "Java is versatile."
+				);
+		Map<String,Long> result = getWordFrequency(paragraphs);
+		System.out.println(result);
+	}
+
+	private static Map<String, Long> getWordFrequency(List<String> paragraphs) {
+		return null;
+	}
+
+}

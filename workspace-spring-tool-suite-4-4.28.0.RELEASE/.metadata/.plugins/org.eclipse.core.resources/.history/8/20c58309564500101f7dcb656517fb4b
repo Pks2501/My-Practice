@@ -1,0 +1,15 @@
+package LeetPractice09062025;
+
+import java.util.Scanner;
+
+public class BabluPractice1 {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);	
+		System.out.println("Enter your First Letter....");
+		int a = sc.nextInt();
+		System.out.println("Type Your First Number " + a);
+		int b = sc.nextInt();
+		System.out.println("Type Your Second Number " + b);
+	}
+
+}

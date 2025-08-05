@@ -1,0 +1,21 @@
+package Practice15July;
+
+public class EvenOrOddNumberRelocation {
+	public static void main(String[] args) {
+		int[] nums = {3, 1, 2, 4, 7, 6};
+		int[] output = getEvenOrOddNumberRelocation(nums);
+	}
+
+	private static int[] getEvenOrOddNumberRelocation(int[] nums) {
+		int oddNumber = 0;
+		int evenNumber = 0;
+		for(int numbers: nums) {
+			if(numbers * 2) {
+				
+			}
+		}
+		return null;
+	}
+	
+
+}

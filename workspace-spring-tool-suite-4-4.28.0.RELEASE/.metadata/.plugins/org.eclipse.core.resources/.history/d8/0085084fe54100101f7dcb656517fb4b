@@ -1,0 +1,12 @@
+package LeetPractice04062025;
+
+public class TopLongestWords {
+	public static void main(String[] args) {
+		List<String> paragraphs = List.of(
+			    "Java streams are extremely powerful and flexible.",
+			    "They simplify data processing in Java!",
+			    "Streams help write clean and concise code."
+			);
+	}
+
+}

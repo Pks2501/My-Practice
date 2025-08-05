@@ -1,0 +1,11 @@
+package Practice23July2025;
+
+public class RemoveDuplicates {
+	public static void main(String[] args) {
+		String str = "programming";
+		String result = getRemoveDuplicates(str);
+		
+	}
+	
+
+}

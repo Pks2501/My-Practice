@@ -1,0 +1,9 @@
+package LeetPractice03062025;
+
+public class BabluPractice1 {
+	public static void main(String[] args) {
+		String input = "Prakash";
+		String output = removeDuplicateChars(input);
+	}
+
+}

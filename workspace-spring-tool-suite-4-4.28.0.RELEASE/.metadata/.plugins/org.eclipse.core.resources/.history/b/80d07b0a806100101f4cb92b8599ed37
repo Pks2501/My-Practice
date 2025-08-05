@@ -1,0 +1,17 @@
+package Practice15July;
+
+import java.util.Arrays;
+
+public class IntegerAverage {
+	public static void main(String[] args) {
+		int [] input = {3, 5, 8, 10, 2};
+		getIntegerAverage(input);
+	
+ 	}
+
+	private static void getIntegerAverage(int [] input) {
+		Long output = Arrays.stream(input).boxed().count();
+		
+	}
+
+}

@@ -1,0 +1,18 @@
+package Practice23July2025;
+
+public class EmployeesMain {
+	public static void main(String[] args) {
+		List<Employee> employees = List.of(
+			    new Employee("Alice", "HR", 75000),
+			    new Employee("Bob", "HR", 82000),
+			    new Employee("Charlie", "HR", 72000),
+			    new Employee("David", "Finance", 90000),
+			    new Employee("Eve", "Finance", 88000),
+			    new Employee("Frank", "Finance", 92000),
+			    new Employee("Grace", "IT", 70000),
+			    new Employee("Heidi", "IT", 69000)
+			);
+		Map<String,List<String>> result = getEmployeesMain(employees);
+	}
+
+}

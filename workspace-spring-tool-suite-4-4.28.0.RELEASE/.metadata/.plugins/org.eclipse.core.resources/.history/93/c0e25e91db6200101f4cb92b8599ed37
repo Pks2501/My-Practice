@@ -1,0 +1,11 @@
+package Practice17July;
+
+import java.util.List;
+
+public class PracticeAnagrams {
+	public static void main(String[] args) {
+		List<String> input = List.of("eat", "tea", "tan", "ate", "nat", "bat");
+		List<String, List<String>> output = getPracticeAnagrams(input);
+	}
+
+}

@@ -1,0 +1,9 @@
+import java.util.Map;
+
+public class CountOfWords {
+	public static void main(String[] args) {
+		String str = "india is my country and I love my  country ";
+		Map<String, Long> wordsCount = getCountOfWords(str);
+	}
+
+}

@@ -1,0 +1,9 @@
+package Practice17July;
+
+public class GroupWordsByChars {
+	public static void main(String[] args) {
+		List<String> input = Arrays.asList("Apple", "  Avocado", "banana", "Berry", "blueberry", "  ", null, "cherry");
+
+	}
+
+}

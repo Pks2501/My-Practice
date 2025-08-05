@@ -1,0 +1,9 @@
+package Practice17July;
+
+public class FrequencyCountOfChars {
+	public static void main(String[] args) {
+		List<String> words = Arrays.asList("Apple", "Banana", "Grape");
+		Map<Character,Long> result = getFrequencyCountOfChars(words);
+	}
+
+}

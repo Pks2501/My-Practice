@@ -1,0 +1,16 @@
+package Practice15July;
+
+import java.util.ArrayList;
+
+public class SecondSmallestUsingSorted {
+	public static void main(String[] args) {
+		int[] nums = {7, 3, 9, 1, 6, 2};
+		getSecondSmallestUsingSorted(nums);
+	}
+
+	private static void getSecondSmallestUsingSorted(int[] nums) {
+		List<Integer>list = new ArrayList<>();
+		
+	}
+
+}

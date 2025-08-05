@@ -1,0 +1,17 @@
+package LeetPractice05062025;
+
+import java.util.List;
+import java.util.Map;
+
+public class GetWordOccurences {
+	public static void main(String[] args) {
+		 List<String> paragraphs = List.of(
+	                "Hello world! This is a test.",
+	                "This test is only a test.",
+	                "In case of an actual emergency..."
+	        );
+
+	        Map<String, Long> wordCount = getWordOccurrences(paragraphs);
+	}
+
+}

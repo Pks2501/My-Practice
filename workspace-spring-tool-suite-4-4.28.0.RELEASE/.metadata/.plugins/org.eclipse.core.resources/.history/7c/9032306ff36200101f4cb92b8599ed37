@@ -1,0 +1,9 @@
+package Practice17July;
+
+public class RemoveVowels {
+	public static void main(String[] args) {
+		List<String> input = List.of("Apple", "Banana", "Cherry", " ", null);
+		Map<String,List<String>> result = getRemoveVowels(input);
+	}
+
+}

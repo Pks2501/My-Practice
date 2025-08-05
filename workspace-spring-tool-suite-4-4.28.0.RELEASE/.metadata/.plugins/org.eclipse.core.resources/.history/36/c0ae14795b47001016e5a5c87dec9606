@@ -1,0 +1,11 @@
+package MalaysianHackerRank;
+
+public class DeliveredOrder extends Order{
+	
+	@Override
+	public void  trackOrder() {
+		System.out.println("Order delivered....");
+	}
+	
+
+}

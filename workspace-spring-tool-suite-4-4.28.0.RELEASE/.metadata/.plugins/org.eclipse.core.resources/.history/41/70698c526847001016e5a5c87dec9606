@@ -1,0 +1,12 @@
+package MalaysianHackerRank;
+
+public class WordFrequencyAnalyzer {
+	public static void main(String[] args) {
+		 List<String> paragraphs = Arrays.asList(
+		            "Java is a class-based, object-oriented programming language.",
+		            "Java is designed to have as few implementation dependencies as possible.",
+		            "It is a general-purpose programming language intended to let application developers write once, run anywhere."
+		        );
+	}
+
+}

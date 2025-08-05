@@ -1,0 +1,11 @@
+package LeetPractice09062025;
+
+import java.util.List;
+
+public class TerminalOperations1 {
+	public static void main(String[] args) {
+		List<String> emails = List.of("john@me.com", "sara@gmail.com", "user@qq.com");
+		List<String> mailCounts = getTerminalOperations1(emails);
+	}
+
+}

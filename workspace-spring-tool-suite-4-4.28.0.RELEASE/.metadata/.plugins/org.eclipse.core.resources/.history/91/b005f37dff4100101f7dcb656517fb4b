@@ -1,0 +1,14 @@
+package LeetPractice05062025;
+
+public class ProductReviewAggregator {
+	List<Review> reviews = List.of(
+		    new Review(101, 5, "Excellent product!"),
+		    new Review(102, 4, "Works well"),
+		    new Review(101, 3, "Okay, but could be better"),
+		    new Review(103, 5, "Absolutely love it"),
+		    new Review(102, 2, "Not what I expected"),
+		    new Review(101, 4, "Pretty good overall"),
+		    new Review(103, 4, "Solid and reliable")
+		);
+
+}

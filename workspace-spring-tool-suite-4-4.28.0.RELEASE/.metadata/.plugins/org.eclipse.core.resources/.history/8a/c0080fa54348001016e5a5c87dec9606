@@ -1,0 +1,22 @@
+package MalaysianHackerRank;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class SortedByScore {
+	public static void main(String[] args) {
+		  Map<String, Integer> scores = new HashMap<>();
+	        scores.put("Alice", 85);
+	        scores.put("Bob", 95);
+	        scores.put("Charlie", 75);
+	        scores.put("David", 90);
+	        Map<String, Integer> sortedByScoreDesc = getSortedByScore(scores);
+		
+	}
+
+	private static Map<String, Integer> getSortedByScore(Map<String, Integer> scores) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

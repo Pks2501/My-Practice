@@ -1,0 +1,11 @@
+package AdvancedJava;
+
+public class Sample {
+	
+	public static void main(String[] args) {
+		String name = "Prakash";
+		Map<Character,Long> charCounts = getCharCounts(name);
+				
+	}
+
+}

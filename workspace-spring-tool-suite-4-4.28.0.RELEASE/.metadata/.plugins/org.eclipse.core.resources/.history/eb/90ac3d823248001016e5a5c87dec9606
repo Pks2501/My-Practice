@@ -1,0 +1,14 @@
+package MalaysianHackerRank;
+
+public class NonRepeatingCharacter {
+	public static void main(String[] args) {
+		String input = "swiss";
+		Map <Character,Integer> output = getNonRepeatingCharacter(input);
+		System.out.println(output);
+	}
+
+	private static String getNonRepeatingCharacter(String input) {
+		return input.chars().mapToObj(c -> (char) c).
+	}
+
+}

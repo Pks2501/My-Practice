@@ -1,0 +1,8 @@
+package StartPractice072025;
+
+public class Transaction {
+	  private String customerId;
+	    private double amount;
+	    private LocalDate transactionDate;
+
+}

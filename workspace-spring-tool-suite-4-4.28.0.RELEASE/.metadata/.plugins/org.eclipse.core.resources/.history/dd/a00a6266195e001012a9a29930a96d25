@@ -1,0 +1,16 @@
+package StartPractice11072025;
+
+import java.time.LocalDate;
+import java.util.List;
+
+public class TransactionMain {
+	public static void main(String[] args) {
+		List<Transaction> transactions = List.of(new Transaction("C001", 1500.0, LocalDate.now().minusDays(20)),
+				new Transaction("C002", 1000.0, LocalDate.now().minusDays(10)),
+				new Transaction("C001", 500.0, LocalDate.now().minusDays(50)),
+				new Transaction("C003", 3000.0, LocalDate.now().minusDays(85)),
+				new Transaction("C002", 700.0, LocalDate.now().minusDays(100)), // should be ignored
+				new Transaction("C003", 1000.0, LocalDate.now().minusDays(5)));
+	}
+
+}

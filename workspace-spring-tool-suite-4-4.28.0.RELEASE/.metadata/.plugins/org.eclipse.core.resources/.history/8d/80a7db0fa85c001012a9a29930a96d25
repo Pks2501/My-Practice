@@ -1,0 +1,8 @@
+package StartPractice090725;
+
+public class EmployeeMain {
+	public static void main(String[] args) {
+		List<Employee> input = 
+	}
+
+}

@@ -1,0 +1,10 @@
+package Practice23July2025;
+
+public class Employees {
+	String name;
+
+	String department;
+
+	double salary;
+
+}

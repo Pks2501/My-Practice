@@ -1,0 +1,6 @@
+package MalaysianHackerRank;
+
+public class ShippedOrder extends Order{
+	
+
+}

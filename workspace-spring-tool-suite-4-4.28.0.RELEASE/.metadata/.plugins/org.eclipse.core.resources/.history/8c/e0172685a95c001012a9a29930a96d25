@@ -1,0 +1,11 @@
+package StartPractice090725;
+
+public class Employee {
+	 public Employee(String string, String string2, int i) {
+		// TODO Auto-generated constructor stub
+	}
+	String name;
+	    String department;
+	    int salary;
+
+}

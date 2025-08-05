@@ -1,0 +1,16 @@
+package LeetPractice04062025;
+
+public class MostFrequentCharacter {
+	public static void main(String[] args) {
+		String input = "hello java stream";
+		String output = getMostFrequentCharacter(input);
+	}
+
+	private static String getMostFrequentCharacter(String input) {
+		Map<Character,Long> frequencyChars =  input.chars()
+				.mapToObj(c -> (char) c)
+				.filter(c -> Character.isWhitespace(c))
+				.count();
+	}
+
+}

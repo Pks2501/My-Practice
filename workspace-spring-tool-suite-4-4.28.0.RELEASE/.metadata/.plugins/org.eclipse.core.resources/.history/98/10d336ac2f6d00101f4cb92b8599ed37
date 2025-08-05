@@ -1,0 +1,11 @@
+
+public class DorusTreaa {
+	public static void main(String[] args) {
+		 String s="abcabcbb";
+		 Long count =getLongestString(s);
+		 
+		 
+		 
+	}
+
+}

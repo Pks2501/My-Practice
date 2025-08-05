@@ -1,0 +1,9 @@
+package LeetPractice09062025;
+
+public class TerminalOperations3 {
+	public static void main(String[] args) {
+		List<String> names = List.of("Alice", "Bob", "Eve", "Uma", "Oscar", "Charlie");
+
+	}
+
+}

@@ -1,0 +1,9 @@
+package MalaysianHackerRank;
+
+public class NonRepeatingCharacter {
+	public static void main(String[] args) {
+		String input = "swiss";
+		String output = getNonRepeatingCharacter(input);
+	}
+
+}

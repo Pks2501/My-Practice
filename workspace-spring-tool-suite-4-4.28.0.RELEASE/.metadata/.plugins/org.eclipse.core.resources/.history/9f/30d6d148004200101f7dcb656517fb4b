@@ -1,0 +1,30 @@
+package LeetPractice05062025;
+
+import java.util.List;
+import java.util.Map;
+import java.util.function.Function;
+import java.util.stream.Collectors;
+
+public class ProductReviewAggregator {
+	public static void main(String[] args) {
+		List<Review> reviews = List.of(
+			    new Review(101, 5, "Excellent product!"),
+			    new Review(102, 4, "Works well"),
+			    new Review(101, 3, "Okay, but could be better"),
+			    new Review(103, 5, "Absolutely love it"),
+			    new Review(102, 2, "Not what I expected"),
+			    new Review(101, 4, "Pretty good overall"),
+			    new Review(103, 4, "Solid and reliable")
+			);
+		
+		Map<Integer,Double> ratings = getProductReviewAggregator(reviews);
+		
+	}
+
+	private static Map<Integer,Double> getProductReviewAggregator(List<Review> reviews) {
+		return reviews.stream().collect(Collectors.groupingBy(Review::getProductId),Collectors
+				.collectingAndThen(Function.identity(), Collectors.averagingInt(review -> )));
+	}
+
+
+}

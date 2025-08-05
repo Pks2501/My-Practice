@@ -1,0 +1,12 @@
+package Practice17July;
+
+import java.util.List;
+import java.util.Map;
+
+public class RemoveVowels {
+	public static void main(String[] args) {
+		List<String> input = List.of("Apple", "Banana", "Cherry", " ", null);
+		Map<String, List<String>> result = getRemoveVowels(input);
+	}
+
+}

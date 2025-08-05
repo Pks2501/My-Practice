@@ -1,0 +1,17 @@
+package Practice23July2025;
+
+import java.util.Map;
+
+public class RemoveDuplicates {
+	public static void main(String[] args) {
+		String str = "programming";
+		String result = getRemoveDuplicates(str);
+		
+	}
+
+	private static String getRemoveDuplicates(String str) {
+		Map<Character,Long> getCharCounts =  str.ch;
+	}
+	
+
+}

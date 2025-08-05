@@ -1,0 +1,9 @@
+package Practice15July;
+
+public class SumOfTwoProducts {
+	public static void main(String[] args) {
+		int [] input = {5, 2, 9, 7, 4};
+		getSumOfTwoProducts(input);
+	}
+
+}

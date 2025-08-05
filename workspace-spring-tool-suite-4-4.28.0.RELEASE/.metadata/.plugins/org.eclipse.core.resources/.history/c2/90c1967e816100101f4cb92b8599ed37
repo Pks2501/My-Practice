@@ -1,0 +1,11 @@
+package Practice15July;
+
+public class ExtraxtUniqueChars {
+	public static void main(String[] args) {
+		List<String> words = Arrays.asList("apple", "banana", "cherry");
+		List<Character> result = getExtraxtUniqueChars(words);
+		
+	}
+	
+
+}

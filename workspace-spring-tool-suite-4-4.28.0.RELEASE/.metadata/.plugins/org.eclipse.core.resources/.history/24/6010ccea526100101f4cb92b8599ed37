@@ -1,0 +1,9 @@
+package Practice15July;
+
+public class FindSecondSmallest {
+	public static void main(String[] args) {
+		int[] input = {12, 5, 8, 19, 2};
+		getSecondSmallest(input);
+	}
+
+}

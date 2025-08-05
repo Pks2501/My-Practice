@@ -1,0 +1,12 @@
+package MalaysianHackerRank;
+
+import java.util.Map;
+
+public class FrequentElements {
+	public static void main(String[] args) {
+		int [] input = {1,1,1,2,2,3};
+		int k =2;
+		Map<Integer,Long> result = getFrequentElements(input);
+	}
+
+}

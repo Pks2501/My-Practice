@@ -1,0 +1,8 @@
+package LeetPractice04062025;
+
+public class Employee {
+	String name;
+	String department;
+	double salary;
+
+}

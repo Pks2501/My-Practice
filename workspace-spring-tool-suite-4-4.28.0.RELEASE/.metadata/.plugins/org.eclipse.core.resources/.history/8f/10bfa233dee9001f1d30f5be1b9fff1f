@@ -1,0 +1,8 @@
+package AdvancedJava;
+
+public class FibonacciLoop {
+ 
+	public static void main(String[] args) {
+		createFibonacci();
+	}
+}
